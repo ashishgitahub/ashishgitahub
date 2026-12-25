@@ -1,16 +1,40 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**ashishgitahub/ashishgitahub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 👋 Hi, I'm Ashish
 
-Here are some ideas to get you started:
+### || यत् भावो - तत् भवति ||
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**AMBITION..!! 🦂 · BR 05 📍**
+
+![Instagram](https://img.shields.io/badge/Instagram-%40_aashishh_._-E4405F?style=for-the-badge&logo=instagram&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-ashishgitahub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+</div>
+
+---
+
+## 🚀 About Me
+
+- 🌱 Currently exploring GitHub and learning how projects are built and shared
+- 🎯 Focused on growing step by step — **ambition first**
+- 📍 From **BR 05**
+- 📸 Instagram: @_aashishh_._
+
+## 🛠️ What I'm Working On
+
+- Learning the basics of Git & GitHub
+- Building my first projects, one repo at a time
+- Growing my presence as a creator
+
+## 📌 Coming Soon
+
+- My first public project
+- A personal portfolio website
+
+---
+
+<div align="center">
+
+**"Jaisa bhaav, waisa bhavishya."** 🤍
+
+</div>
